@@ -2,7 +2,7 @@ README.md
 <br>
 # ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) Hello, I am Giorgi Varadashvili <img src="https://user-images.githubusercontent.com/74038190/216122049-276bc7a5-c760-4849-805a-995d8fa6ea13.png" alt="Eleven O’Clock" width="60" />
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=GioVaradashvili&label=profile%20views&color=000000&style=flat" alt="profile views" /> </p>
-<center><img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700"></center>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
 <br>
 <h1>SKILLS</h1>
 <br>
@@ -113,5 +113,3 @@ README.md
 
 <h1> Commit's </h1> </center>
 <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph"/>
-<br>
-<center>V A R A D A ON TOP ! ! !</center>
