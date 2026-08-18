@@ -96,14 +96,7 @@ README.md
 
 ---
 
- <p align="left">                                                                                                                                                                                                                       
-  <img src="https://avatars.githubusercontent.com/u/145047546?v=4" alt="Mei Chen Avatar" width="60" height="60" style="float: left; margin-right: 15px;">
-  <h4>Ani Nozadze</h4>
-</p>
 
-> "I met Giorgi at GOA Academy and we quickly became friends. We always worked on our projects together and remain close to this day. I have so much love for Giorgi; our friendship is truly infinite! Best of luck, my dear friend!"
->
-> 🌹 **Rating:** ⭐⭐⭐⭐⭐
 
 ### GitHub Activity Overview
 
