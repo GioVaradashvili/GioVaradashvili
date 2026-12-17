@@ -27,9 +27,9 @@ README.md
 <h1>GITHUB STRIKES</h1>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=GioVaradashvili&theme=dark&hide_border=true" alt="GioVaradashvili's Streak Stats" />
 <br>
-<h1>TOP REPOSITORIES</h1>
-<br>
-<img src ="https://github-profile-trophy.vercel.app/?username=GioVaradashvili&theme=dark&no-frame=false&no-bg=true&margin-w=4" />
+<h1>GEORGIA TOP RATING</h1> <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/georgia.md#giovaradashvili">
+  <img src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/georgia/giovaradashvili.svg" alt="gayanvoice/top-github-users/georgia" />
+</a>
 <br>
 <p align="left">
   <img src="https://avatars.githubusercontent.com/u/179490011?v=4" alt="Alex R. Avatar" width="60" height="60" style="float: left; margin-right: 15px;">
